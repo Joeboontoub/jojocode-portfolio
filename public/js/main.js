@@ -1,10 +1,10 @@
 // ---------- ข้อมูลติดต่อ (แก้ที่นี่ที่เดียว) / Contact details: edit here only ----------
 // อีเมลถูกประกอบตอนเปิดหน้า เพื่อลดการโดนบอทเก็บอีเมลไปส่งสแปม
 const CONTACT = {
-  emailUser: "",       // เช่น "prawut.dev"  (ส่วนหน้า @)
-  emailDomain: "",     // เช่น "gmail.com"
-  phone: "",           // เช่น "0812345678"
-  lineId: "",          // เช่น "prawut.dev"
+  emailUser: "joja166776",
+  emailDomain: "gmail.com",
+  phone: "0948855073",
+  lineId: "0948855073",
 };
 
 function setupContact() {

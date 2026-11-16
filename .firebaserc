@@ -1,5 +1,12 @@
 {
   "projects": {
-    "default": "jojocode-61fe8"
+    "default": "forsale-cf1f3"
+  },
+  "targets": {
+    "forsale-cf1f3": {
+      "hosting": {
+        "portfolio": ["jojocode"]
+      }
+    }
   }
 }
