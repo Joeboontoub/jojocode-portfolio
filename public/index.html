@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prawut Jempit | Junior Software Developer</title>
+  <meta name="description" content="Portfolio of Prawut Jempit (ประวุฒิ แจ่มพิศ), junior software developer: Java, Spring Boot, Android, JavaScript, Firebase and Unity." />
+  <meta property="og:title" content="Prawut Jempit | Junior Software Developer" />
+  <meta property="og:description" content="Java · Spring Boot · Android · JavaScript · Firebase · Unity. Real projects with source code." />
+  <meta property="og:image" content="https://jojocode.web.app/img/og.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300563B'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='bold' font-size='34' text-anchor='middle' fill='%23FFD700'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ===== เมนู ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark">J</span> JoJoCode</a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#projects"><span lang="th">ผลงาน</span><span lang="en">Projects</span></a>
+        <a href="#skills"><span lang="th">ทักษะ</span><span lang="en">Skills</span></a>
+        <a href="#journey"><span lang="th">ประวัติ</span><span lang="en">Journey</span></a>
+        <a href="#contact"><span lang="th">ติดต่อ</span><span lang="en">Contact</span></a>
+      </nav>
+      <button class="lang-toggle" type="button" aria-label="Switch language">
+        <span lang="th">EN</span><span lang="en">ไทย</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== ส่วนแนะนำตัว ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="open-badge"><span class="dot"></span>
+          <span lang="th">พร้อมเริ่มงานทันที · Junior Developer</span><span lang="en">Open to work · Junior Developer</span>
+        </p>
+        <h1>
+          <span lang="th">ประวุฒิ แจ่มพิศ</span><span lang="en">Prawut Jempit</span>
+        </h1>
+        <p class="role">Junior Software <span class="gold">Developer</span></p>
+        <p class="lead">
+          <span lang="th">จบ วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ถนัด <b>Java</b> เคยเปิดร้านของตัวเองและเขียนระบบใช้จริงในร้าน ตอนนี้กำลังหางานสายพัฒนาซอฟต์แวร์ ทุกผลงานด้านล่างมีโค้ดให้ดูครบ</span>
+          <span lang="en">B.Sc. in Computer Science (STOU), strongest in <b>Java</b>. I ran my own shop and built the software it used every day. Every project below comes with full source code.</span>
+        </p>
+        <div class="cta">
+          <a class="btn btn-gold" href="#projects"><span lang="th">ดูผลงาน</span><span lang="en">See projects</span></a>
+          <a class="btn btn-ghost" href="#contact"><span lang="th">ติดต่อผม</span><span lang="en">Contact me</span></a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+        <img class="avatar" src="img/me.jpg" alt="Prawut Jempit" width="200" height="200" />
+        <div class="code-card" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">public class</span> <span class="t">Developer</span> {
+  <span class="t">String</span> name = <span class="s">"Prawut Jempit"</span>;
+  <span class="t">String</span> degree = <span class="s">"B.Sc. CS"</span>;
+  <span class="t">String</span> home = <span class="s">"Chumphon, TH"</span>;
+  <span class="t">boolean</span> openToWork = <span class="k">true</span>;
+  <span class="c">// learn → build → ship</span>
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ผลงาน ===== -->
+    <section id="projects" class="section">
+      <h2><span lang="th">ผลงาน</span><span lang="en">Projects</span></h2>
+      <p class="section-sub">
+        <span lang="th">ทุกโปรเจกต์มี README สองภาษา ภาพหน้าจอ และวิธีรัน</span>
+        <span lang="en">Each project has a bilingual README, screenshots and run instructions.</span>
+      </p>
+
+      <!-- หมอพร -->
+      <article class="project">
+        <div class="project-media media-pair">
+          <img src="img/mhorporn-dashboard.jpg" alt="MhorPorn nurse dashboard" loading="lazy" />
+          <img src="img/app-status.jpg" alt="MhorPorn Android app" loading="lazy" class="phone" />
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">Java · Spring Boot · Android</p>
+          <h3>🏥 <span lang="th">ระบบคิวโรงพยาบาล หมอพรออนไลน์</span><span lang="en">MhorPorn Hospital Queue</span></h3>
+          <p>
+            <span lang="th">ผู้ป่วยจองคิวจากบ้านผ่านแอป Android หรือเว็บ ติดตามได้ว่าอีกกี่คิวจะถึงห้องตรวจ และ<b>ได้รับแจ้งเตือนแม้ปิดจอ</b>เมื่อเหลือ 5 คิว ฝั่งพยาบาล/แพทย์มีหน้าคัดกรอง เรียกเข้าห้องตรวจ และจอ TV อัปเดตแบบเรียลไทม์</span>
+            <span lang="en">Patients book from home (Android app or web), see how many queues are ahead, and get a <b>push alert even with the screen off</b> when 5 remain. Nurses and doctors get triage, call-in and a TV display, all updated in real time.</span>
+          </p>
+          <ul class="points">
+            <li><span lang="th">ส่ง WebSocket และแจ้งเตือน<b>หลัง transaction commit</b> หน้าจอไม่อ่านเจอข้อมูลเก่า</span><span lang="en">WebSocket events and alerts fire <b>after the transaction commits</b>, so screens never read stale data</span></li>
+            <li><span lang="th">REST API ใช้ร่วมกันระหว่างเว็บและแอป, BCrypt, ลิงก์สถานะเป็น UUID</span><span lang="en">One service layer shared by web and app, BCrypt passwords, UUID status links</span></li>
+          </ul>
+          <ul class="chips"><li>Java 21</li><li>Spring Boot 3</li><li>MySQL</li><li>WebSocket/STOMP</li><li>Firebase Cloud Messaging</li><li>Android</li><li>Retrofit</li></ul>
+          <div class="links">
+            <a href="https://github.com/Joeboontoub/MhorPorn-Queue-System" target="_blank" rel="noopener">GitHub · Server</a>
+            <a href="https://github.com/Joeboontoub/MhorPorn-Queue-App" target="_blank" rel="noopener">GitHub · Android</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ร้านแซนวิช -->
+      <article class="project reverse">
+        <div class="project-media media-pair">
+          <img src="img/order-details.jpg" alt="Order management page" loading="lazy" />
+          <img src="img/order-storefront.jpg" alt="Storefront on a phone" loading="lazy" class="phone" />
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">JavaScript · Firebase · Cloudflare Workers</p>
+          <h3>🥪 <span lang="th">ระบบร้านแซนวิช (ใช้งานจริง 2022–2025)</span><span lang="en">Order-in-Store (used in my shop 2022–2025)</span></h3>
+          <p>
+            <span lang="th">ลูกค้าสั่งออนไลน์ ขายหน้าร้าน และตัดสต็อก<b>จากที่เดียวกันแบบเรียลไทม์</b> ออร์เดอร์ใหม่เด้งเข้า Telegram ภายหลังผมทบทวนโค้ดของตัวเองและแก้ด้านความปลอดภัยทั้งหมด</span>
+            <span lang="en">Online orders and walk-in sales deduct from <b>one real-time stock</b>; new orders alert my phone on Telegram. Later I reviewed my own code and hardened its security.</span>
+          </p>
+          <ul class="points">
+            <li><span lang="th">ย้าย token ไป <b>Cloudflare Worker</b> + บัญชีบอทแบบสิทธิ์น้อยที่สุด</span><span lang="en">Moved the bot token into a <b>Cloudflare Worker</b> with a least-privilege bot account</span></li>
+            <li><span lang="th">Firestore Security Rules ปกป้องข้อมูลลูกค้า (PDPA) พร้อม<b>ชุดทดสอบ 55 ข้อ</b></span><span lang="en">Firestore Security Rules protect customer data (PDPA), with <b>55 automated tests</b></span></li>
+          </ul>
+          <ul class="chips"><li>JavaScript</li><li>Firestore</li><li>Firebase Auth</li><li>Cloudflare Workers</li><li>Telegram Bot API</li></ul>
+          <div class="links">
+            <a href="https://jojutjan.web.app" target="_blank" rel="noopener"><span lang="th">เปิดเว็บ</span><span lang="en">Live site</span></a>
+            <a href="https://github.com/Joeboontoub/order-in-store" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- เกม -->
+      <article class="project">
+        <div class="project-media">
+          <img src="img/game-cover.jpg" alt="She Likes You game cover" loading="lazy" />
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">Unity · C# · WebGL</p>
+          <h3>🎮 <span lang="th">เกมสยองขวัญ "เธอ ชอบ คุณ"</span><span lang="en">Horror game "She Likes You"</span></h3>
+          <p>
+            <span lang="th">เกมสยองขวัญมุมมองบุคคลที่หนึ่ง เล่นบนเบราว์เซอร์ได้ทั้งคอมและมือถือ ต้องเก็บของ 9 ชิ้นในตึกยามค่ำคืน โดยมี "เธอ" คอยหลอกหลอน</span>
+            <span lang="en">First-person horror game that runs in the browser on desktop and mobile: collect 9 belongings in an office building at night while "she" haunts you.</span>
+          </p>
+          <ul class="points">
+            <li><span lang="th">เขียนเองทั้ง <b>AI ผี</b> (ไล่ล่า, คลานบนเพดาน, โผล่ด้านหลังเฉพาะจุดที่มองเห็นได้), ระบบภารกิจ และลิฟต์ที่ใช้งานได้จริง</span><span lang="en">Wrote the <b>ghost AI</b> (chase, ceiling crawl, appearing behind you only in line of sight), mission system and a working elevator</span></li>
+            <li><span lang="th">ปุ่มควบคุมบนมือถือ เมนูสร้างจากโค้ดทั้งหมด และแก้การแสดงสระ/วรรณยุกต์ไทย</span><span lang="en">Touch controls for phones, menus built entirely from code, and correct Thai text rendering</span></li>
+          </ul>
+          <ul class="chips"><li>Unity</li><li>C#</li><li>WebGL</li><li>Firebase Hosting</li></ul>
+          <div class="links">
+            <a href="https://mybuildinggame.web.app/" target="_blank" rel="noopener"><span lang="th">เล่นเกม</span><span lang="en">Play</span></a>
+            <a href="https://youtu.be/ygsUEgjmWmQ" target="_blank" rel="noopener"><span lang="th">ดูวิดีโอ</span><span lang="en">Video</span></a>
+            <a href="https://github.com/Joeboontoub/SheLikesYou-Portfolio" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== ทักษะ ===== -->
+    <section id="skills" class="section">
+      <h2><span lang="th">ทักษะ</span><span lang="en">Skills</span></h2>
+      <div class="skills">
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <ul class="chips"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>REST API</li><li>WebSocket</li><li>MySQL</li><li>JPA</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul class="chips"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>Thymeleaf</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Mobile &amp; Game</h3>
+          <ul class="chips"><li>Android (Java)</li><li>Retrofit</li><li>Unity</li><li>C#</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud &amp; Tools</h3>
+          <ul class="chips"><li>Firebase</li><li>Cloudflare Workers</li><li>Git / GitHub</li><li>Maven / Gradle</li><li>Firebase Emulator</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ประวัติ ===== -->
+    <section id="journey" class="section">
+      <h2><span lang="th">ประวัติ</span><span lang="en">Journey</span></h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2026</p>
+          <h3><span lang="th">วท.บ. วิทยาการคอมพิวเตอร์</span><span lang="en">B.Sc. in Computer Science</span></h3>
+          <p><span lang="th">มหาวิทยาลัยสุโขทัยธรรมาธิราช (มสธ.) · เรียนจบ รอรับปริญญา</span><span lang="en">Sukhothai Thammathirat Open University (STOU) · graduated, awaiting degree</span></p>
+        </li>
+        <li>
+          <p class="when">2022 – 2025</p>
+          <h3><span lang="th">ผู้ก่อตั้งและเจ้าของร้าน Faa Homemade</span><span lang="en">Founder &amp; Owner, Faa Homemade</span></h3>
+          <p><span lang="th">ร้านแซนวิชโฮมเมด ดูแลทุกอย่างเองตั้งแต่ผลิต ขาย ไปจนถึงเขียนระบบสั่งซื้อและสต็อกที่ร้านใช้จริงทุกวัน</span><span lang="en">Homemade sandwich shop. I handled everything from production and sales to writing the ordering and stock system the shop used every day.</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== ติดต่อ ===== -->
+    <section id="contact" class="section contact">
+      <h2><span lang="th">ติดต่อ</span><span lang="en">Contact</span></h2>
+      <p class="section-sub">
+        <span lang="th">สนใจร่วมงาน ติดต่อได้ทุกช่องทางครับ อยู่ชุมพร พร้อมย้ายหรือทำงานแบบ remote</span>
+        <span lang="en">Happy to talk about any opportunity. Based in Chumphon, Thailand; open to relocation or remote work.</span>
+      </p>
+      <div class="contact-grid">
+        <a class="contact-item" id="contact-email" href="#"><span class="ic">✉️</span><span class="label">Email</span><span class="value"></span></a>
+        <a class="contact-item" id="contact-phone" href="#"><span class="ic">📞</span><span class="label"><span lang="th">โทร</span><span lang="en">Phone</span></span><span class="value"></span></a>
+        <a class="contact-item" id="contact-line" href="#" target="_blank" rel="noopener"><span class="ic">💬</span><span class="label">LINE</span><span class="value"></span></a>
+        <a class="contact-item" href="https://github.com/Joeboontoub" target="_blank" rel="noopener"><span class="ic">🐙</span><span class="label">GitHub</span><span class="value">Joeboontoub</span></a>
+        <a class="contact-item" href="https://www.linkedin.com/in/prawut-jempit" target="_blank" rel="noopener"><span class="ic">💼</span><span class="label">LinkedIn</span><span class="value">prawut-jempit</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Prawut Jempit · JoJoCode · <span lang="th">ทำด้วยมือ ไม่ใช้เทมเพลต</span><span lang="en">Hand-built, no template</span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
