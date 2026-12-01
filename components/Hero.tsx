@@ -20,18 +20,14 @@ export function Hero() {
   const fade = useTransform(scrollYProgress, [0, 0.8], [1, reduce ? 1 : 0]);
 
   return (
-    <section
-      id="home"
-      ref={ref}
-      className="relative isolate flex min-h-[100svh] items-end overflow-hidden pt-24"
-    >
-      <div className="pointer-events-none absolute left-1/2 top-[38%] -z-10 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/25 blur-[120px]" />
+    <section id="home" ref={ref} className="relative isolate flex min-h-[100svh] items-end overflow-hidden pt-24">
+      <div className="pointer-events-none absolute top-[38%] left-1/2 -z-10 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/25 blur-[120px]" />
 
       {/* คำใหญ่ด้านหลัง / giant word behind the portrait */}
       <motion.p
         aria-hidden
         style={{ y: wordY }}
-        className="pointer-events-none absolute inset-x-0 top-20 -z-10 select-none text-center text-[19vw] font-extrabold leading-none tracking-tighter text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.09)] lg:top-16 lg:text-[15vw]"
+        className="pointer-events-none absolute inset-x-0 top-20 -z-10 text-center text-[19vw] leading-none font-extrabold tracking-tighter text-transparent select-none [-webkit-text-stroke:1px_rgba(255,255,255,0.09)] lg:top-16 lg:text-[15vw]"
       >
         JOJOCODE
       </motion.p>
@@ -52,12 +48,25 @@ export function Hero() {
             </span>
             <T th="พร้อมเริ่มงานทันที" en="Open to work" />
           </p>
-          <h1 className="font-extrabold leading-[1.02] tracking-tight">
-            <span className="block whitespace-nowrap text-4xl text-brand sm:text-5xl">
+          <h1 className="leading-[1.02] font-extrabold tracking-tight">
+            <span className="block text-4xl whitespace-nowrap text-brand sm:text-5xl">
               <T th="สวัสดีครับ ผม" en="Hi, I'm" />
             </span>
             <span className="mt-1 block text-5xl text-white sm:text-6xl xl:text-7xl">
-              <T th={<>ประวุฒิ<br className="hidden lg:block" /> แจ่มพิศ</>} en={<>Prawut<br className="hidden lg:block" /> Jempit</>} />
+              <T
+                th={
+                  <>
+                    ประวุฒิ
+                    <br className="hidden lg:block" /> แจ่มพิศ
+                  </>
+                }
+                en={
+                  <>
+                    Prawut
+                    <br className="hidden lg:block" /> Jempit
+                  </>
+                }
+              />
             </span>
           </h1>
           <p className="mt-4 font-mono text-sm text-slate-400 sm:text-base">
@@ -103,8 +112,18 @@ export function Hero() {
         >
           <p className="mx-auto max-w-md text-[15px] leading-relaxed text-slate-300 lg:mx-0">
             <T
-              th={<>จบ วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ถนัด <b className="text-white">Java</b> เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังหางานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ</>}
-              en={<>B.Sc. in Computer Science (STOU), strongest in <b className="text-white">Java</b>. I ran my own shop and built the software it used every day. Every project here comes with full source code.</>}
+              th={
+                <>
+                  จบ วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ถนัด <b className="text-white">Java</b>{" "}
+                  เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังหางานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ
+                </>
+              }
+              en={
+                <>
+                  B.Sc. in Computer Science (STOU), strongest in <b className="text-white">Java</b>. I ran my own shop
+                  and built the software it used every day. Every project here comes with full source code.
+                </>
+              }
             />
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-start">

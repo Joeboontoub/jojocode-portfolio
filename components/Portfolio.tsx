@@ -26,13 +26,18 @@ export function Portfolio() {
   }, []);
 
   return (
-    <section id="portfolio" className="relative pb-24 pt-10 text-slate-900">
-      <div className="relative mx-auto max-w-6xl px-5 lg:px-8">        <h2 className="sr-only">
+    <section id="portfolio" className="relative pt-10 pb-24 text-slate-900">
+      <div className="relative mx-auto max-w-6xl px-5 lg:px-8">
+        {" "}
+        <h2 className="sr-only">
           <T th="ผลงาน" en="Portfolio" />
         </h2>
-
         {/* แท็บ / tabs */}
-        <div role="tablist" aria-label="Portfolio" className="relative mx-auto flex max-w-md rounded-2xl bg-white p-1.5 shadow-xl shadow-slate-900/10 ring-1 ring-black/5">
+        <div
+          role="tablist"
+          aria-label="Portfolio"
+          className="relative mx-auto flex max-w-md rounded-2xl bg-white p-1.5 shadow-xl ring-1 shadow-slate-900/10 ring-black/5"
+        >
           {TABS.map(({ id, th, en, Icon }) => {
             const active = tab === id;
             return (
@@ -62,7 +67,6 @@ export function Portfolio() {
             );
           })}
         </div>
-
         <div className="mt-12">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div
@@ -113,7 +117,13 @@ function ProjectCarousel({ onOpen }: { onOpen: (p: Project) => void }) {
 
   return (
     <div className="relative">
-      <button type="button" aria-label="Previous" onClick={() => go(-1)} disabled={edge.start} className={`${arrow} -left-4`}>
+      <button
+        type="button"
+        aria-label="Previous"
+        onClick={() => go(-1)}
+        disabled={edge.start}
+        className={`${arrow} -left-4`}
+      >
         <IconChevronLeft />
       </button>
       <button type="button" aria-label="Next" onClick={() => go(1)} disabled={edge.end} className={`${arrow} -right-4`}>
@@ -123,7 +133,7 @@ function ProjectCarousel({ onOpen }: { onOpen: (p: Project) => void }) {
       <ul
         ref={track}
         onScroll={update}
-        className="no-scrollbar -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-6 overflow-x-auto px-5 pb-14 pt-4 lg:-mx-6 lg:scroll-px-6 lg:px-6"
+        className="no-scrollbar -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-6 overflow-x-auto px-5 pt-4 pb-14 lg:-mx-6 lg:scroll-px-6 lg:px-6"
       >
         {PROJECTS.map((p, i) => (
           <motion.li
@@ -134,7 +144,7 @@ function ProjectCarousel({ onOpen }: { onOpen: (p: Project) => void }) {
             transition={{ duration: 0.5, delay: i * 0.08 }}
             className="w-[82%] shrink-0 snap-start sm:w-[calc(50%-12px)] lg:w-[calc((100%-48px)/3)]"
           >
-            <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-xl shadow-slate-900/[0.08] ring-1 ring-black/5 transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-slate-900/15">
+            <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-xl ring-1 shadow-slate-900/[0.08] ring-black/5 transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-slate-900/15">
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
                 <Image
                   src={p.cover.src}
@@ -145,14 +155,14 @@ function ProjectCarousel({ onOpen }: { onOpen: (p: Project) => void }) {
                   className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105"
                 />
                 {p.live && (
-                  <span className="absolute right-3 top-3 rounded-full bg-emerald-500 px-2.5 py-1 text-[11px] font-semibold text-white shadow">
+                  <span className="absolute top-3 right-3 rounded-full bg-emerald-500 px-2.5 py-1 text-[11px] font-semibold text-white shadow">
                     <T th="ใช้งานได้จริง" en="Live" />
                   </span>
                 )}
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <p className="font-mono text-xs font-semibold text-brand">{p.kicker}</p>
-                <h3 className="mt-2 text-lg font-bold leading-snug">
+                <h3 className="mt-2 text-lg leading-snug font-bold">
                   <span aria-hidden>{p.emoji} </span>
                   <B v={p.title} />
                 </h3>
@@ -185,12 +195,15 @@ function TechStack() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: i * 0.06 }}
-          className="rounded-2xl bg-white p-6 shadow-xl shadow-slate-900/[0.06] ring-1 ring-black/5"
+          className="rounded-2xl bg-white p-6 shadow-xl ring-1 shadow-slate-900/[0.06] ring-black/5"
         >
           <h3 className="font-bold">{g.group}</h3>
           <ul className="mt-4 flex flex-wrap gap-2">
             {g.items.map((s) => (
-              <li key={s} className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-700 ring-1 ring-slate-200">
+              <li
+                key={s}
+                className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-700 ring-1 ring-slate-200"
+              >
                 {s}
               </li>
             ))}

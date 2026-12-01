@@ -16,7 +16,7 @@ export function PortfolioTitle() {
   // ตัวอักษรสลับสีช่วงสั้น ๆ ตอนพื้นหลังผ่านครึ่งทาง ไม่ให้เป็นเทาบนเทา
   // Flip the text colour quickly at the midpoint so it never sits grey-on-grey.
   const fg = useTransform(p, [0.74, 0.78], ["#ffffff", "#0b1220"]);
-  const lines = useTransform(p, [0.62, 0.9],["rgba(255,255,255,0.05)", "rgba(11,18,32,0.07)"]);
+  const lines = useTransform(p, [0.62, 0.9], ["rgba(255,255,255,0.05)", "rgba(11,18,32,0.07)"]);
 
   return (
     <motion.div ref={ref} style={{ backgroundColor: bg }} className="relative h-[150vh]" aria-hidden>
@@ -24,7 +24,7 @@ export function PortfolioTitle() {
         <motion.div className="topo" style={{ color: lines }} />
         <motion.p
           style={{ scale, color: fg }}
-          className="relative select-none whitespace-nowrap text-[17vw] font-extrabold leading-none tracking-tighter"
+          className="relative text-[17vw] leading-none font-extrabold tracking-tighter whitespace-nowrap select-none"
         >
           <T th="ผลงาน" en="PORTFOLIO" />
         </motion.p>

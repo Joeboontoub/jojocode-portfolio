@@ -39,7 +39,7 @@ export function ProjectDialog({ project, onClose }: { project: Project | null; o
             </button>
           </div>
 
-          <div className="-mt-16 flex gap-3 overflow-x-auto bg-slate-100 px-6 pb-6 pt-16">
+          <div className="-mt-16 flex gap-3 overflow-x-auto bg-slate-100 px-6 pt-16 pb-6">
             {project.gallery.map((g) => (
               <Image
                 key={g.src}
@@ -55,7 +55,7 @@ export function ProjectDialog({ project, onClose }: { project: Project | null; o
 
           <div className="p-6 sm:p-8">
             <p className="font-mono text-xs font-semibold text-brand">{project.kicker}</p>
-            <h3 id="project-dialog-title" className="mt-2 text-2xl font-extrabold leading-snug">
+            <h3 id="project-dialog-title" className="mt-2 text-2xl leading-snug font-extrabold">
               <span aria-hidden>{project.emoji} </span>
               <B v={project.title} />
             </h3>
@@ -74,7 +74,10 @@ export function ProjectDialog({ project, onClose }: { project: Project | null; o
             </ul>
             <ul className="mt-6 flex flex-wrap gap-2">
               {project.tech.map((t) => (
-                <li key={t} className="rounded-lg bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 ring-1 ring-slate-200">
+                <li
+                  key={t}
+                  className="rounded-lg bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 ring-1 ring-slate-200"
+                >
                   {t}
                 </li>
               ))}

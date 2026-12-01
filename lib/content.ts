@@ -24,8 +24,8 @@ export type Project = {
   emoji: string;
   kicker: string;
   title: Bi;
-  summary: Bi;      // ย่อ ใช้บนการ์ด / short, for the card
-  description: Bi;  // เต็ม ใช้ในหน้าต่างรายละเอียด / full, for the dialog
+  summary: Bi; // ย่อ ใช้บนการ์ด / short, for the card
+  description: Bi; // เต็ม ใช้ในหน้าต่างรายละเอียด / full, for the dialog
   points: Bi[];
   tech: string[];
   cover: Img;
@@ -67,8 +67,14 @@ export const PROJECTS: Project[] = [
       { src: "/img/mhorporn-booking.jpg", w: 480, h: 1000, alt: "MhorPorn booking screen", phone: true },
     ],
     links: [
-      { label: { th: "GitHub · Server", en: "GitHub · Server" }, href: "https://github.com/Joeboontoub/MhorPorn-Queue-System" },
-      { label: { th: "GitHub · Android", en: "GitHub · Android" }, href: "https://github.com/Joeboontoub/MhorPorn-Queue-App" },
+      {
+        label: { th: "GitHub · Server", en: "GitHub · Server" },
+        href: "https://github.com/Joeboontoub/MhorPorn-Queue-System",
+      },
+      {
+        label: { th: "GitHub · Android", en: "GitHub · Android" },
+        href: "https://github.com/Joeboontoub/MhorPorn-Queue-App",
+      },
     ],
   },
   {
@@ -110,14 +116,14 @@ export const PROJECTS: Project[] = [
     id: "she-likes-you",
     emoji: "🎮",
     kicker: "Unity · C# · WebGL",
-    title: { th: "เกมสยองขวัญ \"เธอ ชอบ คุณ\"", en: "Horror game \"She Likes You\"" },
+    title: { th: 'เกมสยองขวัญ "เธอ ชอบ คุณ"', en: 'Horror game "She Likes You"' },
     summary: {
       th: "เกมสยองขวัญมุมมองบุคคลที่หนึ่ง เล่นบนเบราว์เซอร์ได้ทั้งคอมและมือถือ",
       en: "First-person horror game that runs in the browser on desktop and mobile.",
     },
     description: {
-      th: "เกมสยองขวัญมุมมองบุคคลที่หนึ่ง เล่นบนเบราว์เซอร์ได้ทั้งคอมและมือถือ ต้องเก็บของ 9 ชิ้นในตึกยามค่ำคืน โดยมี \"เธอ\" คอยหลอกหลอน",
-      en: "First-person horror game that runs in the browser on desktop and mobile: collect 9 belongings in an office building at night while \"she\" haunts you.",
+      th: 'เกมสยองขวัญมุมมองบุคคลที่หนึ่ง เล่นบนเบราว์เซอร์ได้ทั้งคอมและมือถือ ต้องเก็บของ 9 ชิ้นในตึกยามค่ำคืน โดยมี "เธอ" คอยหลอกหลอน',
+      en: 'First-person horror game that runs in the browser on desktop and mobile: collect 9 belongings in an office building at night while "she" haunts you.',
     },
     points: [
       {
@@ -144,9 +150,15 @@ export const PROJECTS: Project[] = [
 // ---------- ทักษะ / Skills ----------
 export const SKILLS: { group: string; items: string[] }[] = [
   { group: "Backend", items: ["Java", "Spring Boot", "Spring Security", "REST API", "WebSocket", "MySQL", "JPA"] },
-  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "JavaScript", "TypeScript", "HTML", "CSS", "Bootstrap", "Thymeleaf"] },
+  {
+    group: "Frontend",
+    items: ["React", "Next.js", "Tailwind CSS", "JavaScript", "TypeScript", "HTML", "CSS", "Bootstrap", "Thymeleaf"],
+  },
   { group: "Mobile & Game", items: ["Android (Java)", "Retrofit", "Unity", "C#"] },
-  { group: "Cloud & Tools", items: ["Firebase", "Cloudflare Workers", "Git / GitHub", "Maven / Gradle", "Firebase Emulator"] },
+  {
+    group: "Cloud & Tools",
+    items: ["Firebase", "Cloudflare Workers", "Git / GitHub", "Maven / Gradle", "Firebase Emulator"],
+  },
 ];
 
 // ---------- ประวัติ / Journey ----------
