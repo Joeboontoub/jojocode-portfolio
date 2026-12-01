@@ -19,6 +19,3 @@ next-env.d.ts
 
 # os
 .DS_Store
-
-# AI-agent notes that `next dev` regenerates automatically
-AGENTS.md
