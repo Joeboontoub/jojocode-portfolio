@@ -49,7 +49,7 @@ Run `npm run check` and `npm run build` before you say a change is done.
 - Never commit to `main`. Branch as `feature/…`, `fix/…`, `docs/…` or `chore/…`, then open a pull request.
 - One topic per PR. Fill in the PR template (what, why, how tested, screenshots for UI changes).
 - Commit messages: imperative subject under ~72 characters ("Add certificates tab"), body explains why.
-- Merging to `main` deploys to production automatically; every PR gets a preview URL.
+- Deploying is manual (`firebase deploy --only hosting:portfolio`) and done by the maintainer. Never deploy unless asked.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

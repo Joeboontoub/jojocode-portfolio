@@ -73,9 +73,15 @@ append an object to `PROJECTS` and put its screenshots in `public/img/`.
 ## 5. Review and release
 
 - CI must pass (lint, type check, format, build) before a PR can be merged.
-- Every PR gets a **preview URL** posted as a comment, so reviewers can click through the real page.
+- For visual changes, attach before/after screenshots so reviewers can see the result without running it.
 - `main` is protected: changes land through pull requests only.
-- **Merging to `main` deploys to https://jojocode.web.app automatically.** There is no manual deploy step.
+- **Deploying is a separate, manual step** done by the maintainer after merging, from an up-to-date `main`:
+  ```bash
+  git switch main && git pull
+  npm ci && npm run build
+  firebase deploy --only hosting:portfolio
+  ```
+  Then open https://jojocode.web.app and check the change is live.
 
 ## 6. Working together remotely
 
