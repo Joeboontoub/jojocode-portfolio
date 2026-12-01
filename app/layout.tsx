@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Prompt } from "next/font/google";
 import { MotionProvider } from "@/components/MotionProvider";
+import { ICONS } from "@/lib/icons";
 import "./globals.css";
 
 const prompt = Prompt({
@@ -23,6 +24,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://jojocode.web.app"),
   title,
   description,
+  // ไอคอนบนแท็บ (ดู lib/icons.ts) / tab icon, see lib/icons.ts
+  icons: {
+    icon: [
+      { url: ICONS.svg, type: "image/svg+xml" },
+      { url: ICONS.ico, sizes: "any" },
+    ],
+    apple: ICONS.apple,
+  },
   openGraph: {
     title,
     description: "Java · Spring Boot · Android · JavaScript · Firebase · Unity. Real projects with source code.",
