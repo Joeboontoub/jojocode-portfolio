@@ -14,20 +14,18 @@
 </p>
 
 ## 🇹🇭 ภาษาไทย
-เว็บหน้าเดียวที่เขียนเองทั้งหมดด้วย HTML, CSS และ JavaScript ล้วน (ไม่ใช้เทมเพลตหรือเฟรมเวิร์ก)
-- **สลับภาษาไทย/อังกฤษ** ได้ทันที และเลือกภาษาให้อัตโนมัติตามเบราว์เซอร์ (ใช้ `?lang=en` บังคับภาษาได้)
+เว็บหน้าเดียวสร้างด้วย **React + Next.js + Tailwind CSS** และ Motion สำหรับแอนิเมชัน
+- ธีมมืด/สว่างพร้อมเส้นคอนทัวร์ เมนูลอยแบบ pill และแอนิเมชันตามการเลื่อนหน้า
+- **สลับภาษาไทย/อังกฤษ** ได้ทันที ไม่กระพริบตอนโหลด และเลือกภาษาให้อัตโนมัติตามเบราว์เซอร์ (ใช้ `?lang=en` บังคับภาษาได้)
 - **รองรับมือถือ** และผู้ใช้ที่ตั้งค่าลดการเคลื่อนไหว (`prefers-reduced-motion`)
-- ธีมเขียว-ทองเดียวกับแบนเนอร์ LinkedIn
-- ขนาดรวมประมาณ 0.5 MB รูปย่อตามขนาดที่แสดงจริง
-- Deploy บน Firebase Hosting พร้อมตั้ง Cache-Control ให้ผู้ชมเห็นเวอร์ชันใหม่ทันทีหลังอัปเดต
+- Build เป็นไฟล์ static (`out/`) แล้ว deploy บน Firebase Hosting
 
 ## 🇬🇧 English
-A single page written by hand in plain HTML, CSS and JavaScript (no template, no framework).
-- **Thai / English toggle**, defaulting to the browser language (`?lang=en` forces English)
+A single-page portfolio built with **React, Next.js and Tailwind CSS**, animated with Motion.
+- Dark-to-light theme with topographic lines, a floating pill menu and scroll-driven animation
+- **Thai / English toggle** with no flash on load, defaulting to the browser language (`?lang=en` forces English)
 - **Responsive**, and respects `prefers-reduced-motion`
-- Green and gold theme matching my LinkedIn banner
-- About 0.5 MB in total; images resized to their displayed size
-- Deployed on Firebase Hosting with Cache-Control headers so updates show immediately
+- Built as a static export (`out/`) and deployed on Firebase Hosting
 
 ## Projects featured
 | Project | Repository |
@@ -39,6 +37,9 @@ A single page written by hand in plain HTML, CSS and JavaScript (no template, no
 
 ## Run locally
 ```bash
-firebase emulators:start --only hosting   # then open http://localhost:5000
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # static site in out/
+firebase deploy --only hosting:portfolio
 ```
-Contact details are set in one place: `public/js/main.js` (`CONTACT`).
+All text, projects and contact details live in one file: `lib/content.ts`.
