@@ -1,0 +1,31 @@
+name: Bug report
+description: Something on the site looks or works wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open https://jojocode.web.app/?lang=en on an iPhone
+        2. Scroll to Contact
+        3. Tap "Email me"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari 19
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Paste screenshots or console errors here.
