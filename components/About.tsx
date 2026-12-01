@@ -10,7 +10,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export function About() {
   return (
-    <section id="about" className="relative pb-28 pt-24 sm:pt-32">
+    <section id="about" className="relative pt-24 pb-28 sm:pt-32">
       <div className="mx-auto max-w-6xl px-5 lg:px-8">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -20,8 +20,16 @@ export function About() {
           className="text-center text-5xl font-extrabold tracking-tight sm:text-7xl"
         >
           <T
-            th={<>เกี่ยวกับ<span className="text-brand">ผม</span></>}
-            en={<>About <span className="text-brand">Me</span></>}
+            th={
+              <>
+                เกี่ยวกับ<span className="text-brand">ผม</span>
+              </>
+            }
+            en={
+              <>
+                About <span className="text-brand">Me</span>
+              </>
+            }
           />
         </motion.h2>
 
@@ -42,10 +50,7 @@ export function About() {
             </p>
             <p className="inline-flex items-center gap-2 text-sm text-slate-400">
               <IconPin width={16} height={16} className="text-gold" />
-              <T
-                th="ชุมพร · พร้อมย้ายที่ทำงานหรือทำงานแบบ remote"
-                en="Chumphon, Thailand · open to relocation or remote"
-              />
+              <T th="ชุมพร · พร้อมย้ายที่ทำงานหรือทำงานแบบ remote" en="Chumphon, Thailand · open to relocation or remote" />
             </p>
           </motion.div>
 
@@ -64,12 +69,18 @@ export function About() {
               <span className="ml-3 font-mono text-xs text-slate-500">Developer.java</span>
             </div>
             <pre className="overflow-x-auto p-5 font-mono text-[13px] leading-6 text-slate-300 sm:text-sm">
-              <span className="text-violet-400">public class</span> <span className="text-sky-300">Developer</span> {"{"}
-              {"\n  "}<span className="text-sky-300">String</span> name = <span className="text-emerald-300">&quot;Prawut Jempit&quot;</span>;
-              {"\n  "}<span className="text-sky-300">String</span> degree = <span className="text-emerald-300">&quot;B.Sc. CS&quot;</span>;
-              {"\n  "}<span className="text-sky-300">String</span> home = <span className="text-emerald-300">&quot;Chumphon, TH&quot;</span>;
-              {"\n  "}<span className="text-sky-300">boolean</span> openToWork = <span className="text-violet-400">true</span>;
-              {"\n  "}<span className="text-slate-500">{"// learn → build → ship"}</span>
+              <span className="text-violet-400">public class</span> <span className="text-sky-300">Developer</span>{" "}
+              {"{"}
+              {"\n  "}
+              <span className="text-sky-300">String</span> name ={" "}
+              <span className="text-emerald-300">&quot;Prawut Jempit&quot;</span>;{"\n  "}
+              <span className="text-sky-300">String</span> degree ={" "}
+              <span className="text-emerald-300">&quot;B.Sc. CS&quot;</span>;{"\n  "}
+              <span className="text-sky-300">String</span> home ={" "}
+              <span className="text-emerald-300">&quot;Chumphon, TH&quot;</span>;{"\n  "}
+              <span className="text-sky-300">boolean</span> openToWork = <span className="text-violet-400">true</span>;
+              {"\n  "}
+              <span className="text-slate-500">{"// learn → build → ship"}</span>
               {"\n}"}
             </pre>
           </motion.div>
@@ -103,7 +114,7 @@ function Timeline({ heading, items }: { heading: { th: string; en: string }; ite
             transition={{ duration: 0.6, ease }}
             className="relative"
           >
-            <span className="absolute -left-[45px] top-0 grid h-7 w-7 place-items-center rounded-full bg-white text-xs font-bold text-ink ring-4 ring-ink">
+            <span className="absolute top-0 -left-[45px] grid h-7 w-7 place-items-center rounded-full bg-white text-xs font-bold text-ink ring-4 ring-ink">
               {i + 1}
             </span>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -120,7 +131,10 @@ function Timeline({ heading, items }: { heading: { th: string; en: string }; ite
             </p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {it.tags.map((t) => (
-                <li key={t.en} className="rounded-md bg-white/5 px-2 py-0.5 text-xs text-slate-400 ring-1 ring-white/10">
+                <li
+                  key={t.en}
+                  className="rounded-md bg-white/5 px-2 py-0.5 text-xs text-slate-400 ring-1 ring-white/10"
+                >
                   <B v={t} />
                 </li>
               ))}

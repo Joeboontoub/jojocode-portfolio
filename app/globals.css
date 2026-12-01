@@ -4,12 +4,12 @@
   --font-sans: var(--font-prompt), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-jb), ui-monospace, monospace;
 
-  --color-ink: #060a14;        /* พื้นหลังมืด / dark background */
-  --color-ink-2: #0c1322;      /* การ์ดบนพื้นมืด / cards on dark */
-  --color-paper: #f3f5fa;      /* พื้นหลังสว่าง / light background */
-  --color-brand: #2f6bff;      /* น้ำเงินหลัก / primary blue */
+  --color-ink: #060a14; /* พื้นหลังมืด / dark background */
+  --color-ink-2: #0c1322; /* การ์ดบนพื้นมืด / cards on dark */
+  --color-paper: #f3f5fa; /* พื้นหลังสว่าง / light background */
+  --color-brand: #2f6bff; /* น้ำเงินหลัก / primary blue */
   --color-brand-2: #1d4fe0;
-  --color-gold: #f2c14e;       /* ทองจากสายสะพาย / gold accent */
+  --color-gold: #f2c14e; /* ทองจากสายสะพาย / gold accent */
 }
 
 html {
