@@ -175,7 +175,7 @@ export const EDUCATION: TimelineItem[] = [
     when: "2026",
     org: { th: "มหาวิทยาลัยสุโขทัยธรรมาธิราช (มสธ.)", en: "Sukhothai Thammathirat Open University" },
     title: { th: "วท.บ. วิทยาการคอมพิวเตอร์", en: "B.Sc. in Computer Science" },
-    detail: { th: "เรียนจบแล้ว รอรับปริญญา", en: "Graduated, awaiting degree conferral" },
+    detail: { th: "สอบครบทุกวิชาแล้ว รอประกาศผลวิชาสุดท้าย", en: "All exams completed, awaiting final results" },
     tags: [{ th: "ปริญญาตรี", en: "Bachelor's" }],
   },
 ];
