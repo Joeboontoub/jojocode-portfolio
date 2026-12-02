@@ -114,14 +114,14 @@ export function Hero() {
             <T
               th={
                 <>
-                  จบ วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ถนัด <b className="text-white">Java</b>{" "}
-                  เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังหางานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ
+                  นักศึกษา วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ชั้นปีสุดท้าย ถนัด <b className="text-white">Java</b>{" "}
+                  เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังหาที่ฝึกงานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ
                 </>
               }
               en={
                 <>
-                  B.Sc. in Computer Science (STOU), strongest in <b className="text-white">Java</b>. I ran my own shop
-                  and built the software it used every day. Every project here comes with full source code.
+                  Final-year Computer Science student (STOU), strongest in <b className="text-white">Java</b>. I ran my
+                  own shop and built the software it used every day. Every project here comes with full source code.
                 </>
               }
             />
