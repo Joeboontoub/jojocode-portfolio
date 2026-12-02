@@ -28,7 +28,6 @@ export function Portfolio() {
   return (
     <section id="portfolio" className="relative pt-10 pb-24 text-slate-900">
       <div className="relative mx-auto max-w-6xl px-5 lg:px-8">
-        {" "}
         <h2 className="sr-only">
           <T th="ผลงาน" en="Portfolio" />
         </h2>

@@ -16,9 +16,9 @@ const mono = JetBrains_Mono({
   weight: ["400", "600"],
 });
 
-const title = "Prawut Jempit | Junior Software Developer";
+const title = "Prawut Jempit | Software Developer Intern";
 const description =
-  "Portfolio of Prawut Jempit (ประวุฒิ แจ่มพิศ), junior software developer: Java, Spring Boot, Android, JavaScript, Firebase and Unity.";
+  "Portfolio of Prawut Jempit (ประวุฒิ แจ่มพิศ), software developer intern: Java, Spring Boot, Android, JavaScript, Firebase and Unity.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jojocode.web.app"),
