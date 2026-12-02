@@ -70,7 +70,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="mt-4 font-mono text-sm text-slate-400 sm:text-base">
-            Junior Software <span className="text-gold">Developer</span>
+            Software Developer <span className="text-gold">Intern</span>
           </p>
           <div className="mt-7 hidden items-center gap-3 lg:flex">
             <a
