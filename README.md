@@ -45,6 +45,8 @@
 
 | โปรเจกต์                                            | Repository                                                                    |
 | -------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 🥪 เว็บสั่งแซนวิชล่วงหน้าแบบ 3D ของร้านผม (three.js)      | [faa-preorder](https://github.com/Joeboontoub/faa-preorder)                   |
+| ❄️ เว็บร้าน KKT งานไฟฟ้า ชุมพร (งานลูกค้าจริง)            | [kkt-service](https://github.com/Joeboontoub/kkt-service)                     |
 | 🏥 ระบบคิวโรงพยาบาล MhorPorn (เซิร์ฟเวอร์ Spring Boot) | [MhorPorn-Queue-System](https://github.com/Joeboontoub/MhorPorn-Queue-System) |
 | 📱 แอป Android ของ MhorPorn                        | [MhorPorn-Queue-App](https://github.com/Joeboontoub/MhorPorn-Queue-App)       |
 | 🥪 Order-in-Store (ระบบสั่งอาหารแบบเรียลไทม์ของร้านผม)  | [order-in-store](https://github.com/Joeboontoub/order-in-store)               |
@@ -89,12 +91,14 @@ A single-page portfolio built with **React, Next.js and Tailwind CSS**, animated
 
 ### Projects featured
 
-| Project                                            | Repository                                                                    |
-| -------------------------------------------------- | ----------------------------------------------------------------------------- |
-| 🏥 MhorPorn hospital queue (Spring Boot server)    | [MhorPorn-Queue-System](https://github.com/Joeboontoub/MhorPorn-Queue-System) |
-| 📱 MhorPorn Android app                            | [MhorPorn-Queue-App](https://github.com/Joeboontoub/MhorPorn-Queue-App)       |
-| 🥪 Order-in-Store (real-time ordering for my shop) | [order-in-store](https://github.com/Joeboontoub/order-in-store)               |
-| 🎮 "She Likes You" Unity horror game               | [SheLikesYou-Portfolio](https://github.com/Joeboontoub/SheLikesYou-Portfolio) |
+| Project                                              | Repository                                                                    |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 🥪 3D sandwich pre-order site for my shop (three.js) | [faa-preorder](https://github.com/Joeboontoub/faa-preorder)                   |
+| ❄️ KKT Electrical shop website (real client)         | [kkt-service](https://github.com/Joeboontoub/kkt-service)                     |
+| 🏥 MhorPorn hospital queue (Spring Boot server)      | [MhorPorn-Queue-System](https://github.com/Joeboontoub/MhorPorn-Queue-System) |
+| 📱 MhorPorn Android app                              | [MhorPorn-Queue-App](https://github.com/Joeboontoub/MhorPorn-Queue-App)       |
+| 🥪 Order-in-Store (real-time ordering for my shop)   | [order-in-store](https://github.com/Joeboontoub/order-in-store)               |
+| 🎮 "She Likes You" Unity horror game                 | [SheLikesYou-Portfolio](https://github.com/Joeboontoub/SheLikesYou-Portfolio) |
 
 ### Run locally
 
