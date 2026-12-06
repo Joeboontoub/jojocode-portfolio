@@ -64,6 +64,11 @@ Run `npm run check` and `npm run build` before you say a change is done.
 10. **Do not weaken the repository protection.** Keep CI least-privilege (`permissions: contents: read`), keep
     actions pinned to full commit SHAs, and do not remove the `check-build` job, which the `main` ruleset requires.
     Why: the repository is public; a workflow with write permissions or a moved action tag can be abused.
+11. **Ask the maintainer before anything hard to undo or visible to others**: deploying (`firebase deploy`),
+    pushing, force-pushing, deleting files or branches, and merging pull requests.
+    Explain what will happen and wait for a yes; approval for one action does not cover the next.
+    Why: a deploy changes the live portfolio recruiters see at once, and a force push or a deleted branch can lose
+    work that no new commit brings back.
 
 ## Workflow
 
