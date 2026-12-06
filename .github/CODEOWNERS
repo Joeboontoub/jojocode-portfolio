@@ -1,0 +1,8 @@
+# Who is asked to review each part of the repository.
+# The maintainer reviews everything; add teammates per path as the team grows, e.g.
+#   /lib/content.ts   @Joeboontoub @content-teammate
+*                 @Joeboontoub
+
+# Changes here affect security (CSP, headers) or the release process.
+/.github/         @Joeboontoub
+/firebase.json    @Joeboontoub
