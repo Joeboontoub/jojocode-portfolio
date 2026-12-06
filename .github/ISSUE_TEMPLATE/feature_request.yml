@@ -1,24 +1,32 @@
-name: Feature or content change
-description: Propose a new section, project, or improvement
+name: ขอเพิ่มหรือเปลี่ยน / Feature or content change
+description: เสนอส่วนใหม่ โปรเจกต์ใหม่ หรือการปรับปรุง / Propose a new section, project, or improvement
+title: "Add: <English> / เพิ่ม: <ไทย>"
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        กรอกเป็นภาษาไทยหรืออังกฤษก็ได้ ผู้ดูแลจะเติมอีกภาษาให้
+        Write in Thai or English; the maintainer will add the other language.
   - type: textarea
     id: goal
     attributes:
-      label: Goal
-      description: What should be possible or better, and for whom (visitors, recruiters, maintainers)?
+      label: เป้าหมาย / Goal
+      description: อะไรควรทำได้หรือดีขึ้น และเพื่อใคร (ผู้เข้าชม, ผู้รับสมัครงาน, ผู้ดูแล) / What should be possible or better, and for whom (visitors, recruiters, maintainers)?
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proposal
-      description: How you would do it. Mockups or links to examples help.
+      label: วิธีที่เสนอ / Proposal
+      description: จะทำอย่างไร แนบภาพร่างหรือลิงก์ตัวอย่างได้ / How you would do it. Mockups or links to examples help.
   - type: textarea
     id: done
     attributes:
-      label: Done when
-      description: A short checklist that tells us the work is finished.
+      label: เสร็จเมื่อ / Done when
+      description: เช็กลิสต์สั้น ๆ ที่บอกว่างานเสร็จแล้ว / A short checklist that tells us the work is finished.
       placeholder: |
-        - [ ] New section appears in both Thai and English
-        - [ ] Works on phone-sized screens
+        - [ ] ส่วนใหม่แสดงทั้งภาษาไทยและอังกฤษ / New section appears in both Thai and English
+        - [ ] ใช้งานได้บนจอขนาดมือถือ / Works on phone-sized screens
+    validations:
+      required: true
