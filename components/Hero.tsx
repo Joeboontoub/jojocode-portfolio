@@ -70,7 +70,7 @@ export function Hero() {
             </span>
           </h1>
           <p className="mt-4 font-mono text-sm text-slate-400 sm:text-base">
-            Software Developer <span className="text-gold">Intern</span>
+            <span className="text-gold">Junior</span> Software Developer
           </p>
           <div className="mt-7 hidden items-center gap-3 lg:flex">
             <a
@@ -114,14 +114,15 @@ export function Hero() {
             <T
               th={
                 <>
-                  นักศึกษา วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) ชั้นปีสุดท้าย ถนัด <b className="text-white">Java</b>{" "}
-                  เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังหาที่ฝึกงานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ
+                  เรียนครบหลักสูตร วท.บ. วิทยาการคอมพิวเตอร์ (มสธ.) แล้ว ถนัด <b className="text-white">Java</b>{" "}
+                  เคยเปิดร้านของตัวเองและเขียนระบบที่ร้านใช้จริงทุกวัน ตอนนี้กำลังมองหางานสายพัฒนาซอฟต์แวร์ ทุกผลงานมีโค้ดให้ดูครบ
                 </>
               }
               en={
                 <>
-                  Final-year Computer Science student (STOU), strongest in <b className="text-white">Java</b>. I ran my
-                  own shop and built the software it used every day. Every project here comes with full source code.
+                  Computer Science (B.Sc., STOU), all coursework completed. Strongest in{" "}
+                  <b className="text-white">Java</b>. I ran my own shop and built the software it used every day. Every
+                  project here comes with full source code.
                 </>
               }
             />
